@@ -1,5 +1,5 @@
 # 💫 About Me:
-Learning how AI works<br>* Strengthening my computer networking skills<br>* Building a free self hosted canva alternative<br>* Practicing Linux administration and automation<br>
+I'm an aspiring IT and computer networking professional passionate about Linux, networking, AI and self hosting. I enjoy building practical solutions to real-world problems while continuously expanding my technical skills.
 
 
 ## 🌐 Socials:
