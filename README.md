@@ -1,6 +1,13 @@
 # 💫 About Me:
 I'm an aspiring IT and computer networking professional passionate about Linux, networking, AI and self hosting. I enjoy building practical solutions to real-world problems while continuously expanding my technical skills.
 
+## 🌱 Goals
+
+* Learn how AI works and as it evolves
+* Make a difference in the open source community
+* Contribute to open-source projects
+* Keep building projects that solve real problems
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kwameotieno/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kwame.m.otieno@gmail.com) 
